@@ -1,0 +1,19 @@
+{
+	"name": "2 Anugerah Variasi - Layanan Kaca Film & Backlit",
+	"short_name": "2AV",
+	"description": "Layanan profesional pemasangan kaca film gedung dan mobil, backleed dan detailing berkualitas tinggi",
+	"start_url": "/",
+	"display": "standalone",
+	"background_color": "#ffffff",
+	"theme_color": "#000000",
+	"orientation": "portrait-primary",
+	"icons": [
+		{
+			"src": "/favicon/favicon.ico",
+			"sizes": "any",
+			"type": "image/x-icon"
+		}
+	],
+	"lang": "id",
+	"dir": "ltr"
+}
